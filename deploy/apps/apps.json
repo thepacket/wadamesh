@@ -551,6 +551,16 @@
       "desc": "The farthest nodes heard directly, with no repeater between: distance, bearing, signal and when.",
       "icon": "radio",
       "seed": false
+    },
+    {
+      "id": "netlog",
+      "name": "Net Log",
+      "ver": "1.0",
+      "released": "2026-12-12",
+      "desc": "Messages from every channel in one live list. Filter by channel, find by sender or text; nothing is saved.",
+      "requires": "sdk_ext",
+      "icon": "message",
+      "seed": false
     }
   ]
 }
